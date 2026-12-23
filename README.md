@@ -64,7 +64,7 @@ Library-Management-System/
 
 ### 1️ Clone the Repository
 ```bash
-git clone https://github.com/your-username/Library-Management-System.git
+git clone https://github.com/arpanAdhikari6/Library-Management-System.git
 cd Library-Management-System
 ```
 ### 2️ Build the Project
